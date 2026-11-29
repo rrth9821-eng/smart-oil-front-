@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="so_bg">#161614</color>
+
+    <!-- 카카오내비 화면(KNNaviView)은 AppCompat 테마가 필요합니다 (튜토리얼의 AppTheme 와 같은 역할) -->
+    <style name="Theme.SmartOil.Navi" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/so_bg</item>
+        <item name="colorPrimary">@color/so_bg</item>
+    </style>
+</resources>
